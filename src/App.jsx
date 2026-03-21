@@ -6,11 +6,12 @@ import { LengthSlider } from "./components/LengthSlider";
 
 const App = () => {
 
-  const [password, setPassword] = useState("");
   const [length, setLength] = useState(19);
 
+  console.log("Re-rendered");
+
   return (
-    <PasswordContext.Provider value ={{password,setPassword, length}}>
+    <PasswordContext.Provider value ={{length}}>
       <div className='bg-black mt-14 w-290 rounded-4xl ml-90 pb-30 flex flex-col items-center'>
         <Pagetitle></Pagetitle>
         <PasswordField></PasswordField>
