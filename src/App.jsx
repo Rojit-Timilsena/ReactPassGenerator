@@ -8,8 +8,6 @@ const App = () => {
 
   const [length, setLength] = useState(19);
 
-  console.log("Re-rendered");
-
   return (
     <PasswordContext.Provider value ={{length}}>
       <div className='bg-black mt-14 w-290 rounded-4xl ml-90 pb-30 flex flex-col items-center'>

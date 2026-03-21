@@ -16,7 +16,7 @@ const PasswordField = () => {
       .then(()=> {
         setCopied(true);
 
-        setTimeout(()=>setCopied(false),2000)
+        setTimeout(()=>setCopied(false),2000);
       })
       .catch(() => setCopied(false));
   }
